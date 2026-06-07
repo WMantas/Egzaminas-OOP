@@ -1,0 +1,21 @@
+# Visual Studio temporary and working files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build outputs (Compiled binaries)
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# Package manager folders
+packages/
+
+# OS-specific hidden files
+Thumbs.db
+.DS_Store
