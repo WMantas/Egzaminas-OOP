@@ -12,3 +12,9 @@
 1. **Procesoriaus branduolių riba:** Programa naudoja tik `(CPU branduoliai - 1)` gijų skaičių, kad neperkrautų kompiuterio.
 2. **Kodo atskyrimas:** Slaptažodžių generavimas (`CombinationGenerator`) ir tikrinimas (`HashValidator`) yra visiškai atskirti vienas nuo kito.
 3. **Darbo padalinimas:** Abėcėlė padalinama gijoms naudojant liekanos operaciją (`%`), todėl gijos netikrina tų pačių derinių.
+
+## [2 Versija] Atlikta: Šifravimo ir tikrinimo logika
+Šioje stadijoje į projektą įtraukti pradiniai kriptografiniai failai:
+* **PasswordHasher.cs**: Prideda druską (salt) prie teksto ir sugeneruoja SHA-256 maišos kodą.
+* **PasswordGenerator.cs**: Sukuria atsitiktinį 4–5 simbolių slaptažodį testavimui.
+* **HashValidator.cs**: Klasė, kuri palygina spėjamą slaptažodį su tikruoju taikiniu.
