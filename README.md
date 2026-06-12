@@ -23,3 +23,6 @@
 Šioje stadijoje realizuotas pagrindinis brute-force variklis:
 * **CombinationGenerator.cs**: Sukurti paprasti `foreach` ciklai (1-6 simbolių), kurie ieško slaptažodžio be išankstinio ilgio žinojimo.
 * **BruteForceEngine.cs**: Daugiagijis valdiklis, kuris naudoja `(CPU branduoliai - 1)` gijų skaičių, padalina abėcėlę gijoms naudojant `%` ir naudoja `CancellationToken` momentiniam stabdymui.
+
+## [4 Versija] Atlikta: Sutvarkyta UI 
+Šioje stadijoje yra realizuojam visų mygtukų sujungimas su programos kodu

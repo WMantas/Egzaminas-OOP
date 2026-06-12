@@ -12,13 +12,13 @@ namespace Egzamins_OOP_C_
 
         public string GenerateRandomPassword()
         {
-            // [4-6) means inclusive of 4, exclusive of 6 -> so length is either 4 or 5
+            // [4-6) 
             int length = _random.Next(4, 6);
             StringBuilder sb = new StringBuilder();
 
             for (int i = 0; i < length; i++)
             {
-                sb.Append(ALPHABET[_random.Next(ALPHABET.Length)]);
+                sb.Append(CHAR_POOL[_random.Next(CHAR_POOL.Length)]);
             }
 
             return sb.ToString();
